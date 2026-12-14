@@ -114,6 +114,20 @@ window.PORTFOLIO = {
       "link": ""
     },
     {
+      "title": "Advanced Cybersecurity Project and Career Readiness Training",
+      "subtitle": "Certificate of Completion · September 2026",
+      "description": "Advanced project-based cybersecurity training (June–September 2026), including hands-on practice, real-world case studies and collaborative professional skills development. NIST RAMPS-funded training organized by Stevens Institute of Technology, Rowan University and the American Bureau of Shipping (ABS).",
+      "image": "assets/documents/credentials/nist-ramps-advanced.png",
+      "link": "assets/documents/credentials/nist-ramps-advanced.pdf"
+    },
+    {
+      "title": "Cybersecurity Fundamental and Career Readiness Training",
+      "subtitle": "Certificate of Completion · July 2026",
+      "description": "Introductory cybersecurity training (March–May 2026), including cybersecurity fundamentals, critical infrastructure applications, industry case studies and career readiness development. NIST RAMPS-funded training organized by Stevens Institute of Technology, Rowan University and the American Bureau of Shipping (ABS).",
+      "image": "assets/documents/credentials/nist-ramps-fundamentals.png",
+      "link": "assets/documents/credentials/nist-ramps-fundamentals.pdf"
+    },
+    {
       "title": "CyberPatriot Cybersecurity Competition",
       "subtitle": "Defensive security exercises",
       "description": "Collaborated on system hardening, troubleshooting and security configuration.",
