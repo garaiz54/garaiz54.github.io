@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>ETHAN GARAIZAR</title>
+    <script type="text/javascript" src="d3/d3.v3.min.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        .axis path,
+        .axis line {
+            fill: none;
+            stroke: black;
+            shape-rendering: crispEdges;
+        }
+
+        .axis text {
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+    <script type="text/javascript">
+        var w = 700;
+        var h = 500;
+        var padding = 60;
+
+        var dataset = [];
+        var totalObjects = 50;
+
+        for (var i = 0; i < totalObjects; i++) {
+            var xVal = Math.floor(Math.random() * 101);
+            var yVal = Math.floor(Math.random() * 101);
+
+            dataset.push({
+                x: xVal,
+                y: yVal,
+                shape: i < 25 ? "circle" : "triangle-up"
+            });
+        }
+
+        var sizeScale = d3.scale.linear()
+            .domain([0, 100])
+            .range([5, 50]);
+
+        dataset.forEach(function(d) {
+            d.sizeValue = sizeScale(d.x);
+        });
+
+        var avgSize = d3.mean(dataset, function(d) {
+            return d.sizeValue;
+        });
+
+        var xScale = d3.scale.linear()
+            .domain([
+                d3.min(dataset, function(d) { return d.x; }),
+                d3.max(dataset, function(d) { return d.x; })
+            ])
+            .range([padding, w - padding]);
+
+        var yScale = d3.scale.linear()
+            .domain([
+                d3.min(dataset, function(d) { return d.y; }),
+                d3.max(dataset, function(d) { return d.y; })
+            ])
+            .range([h - padding, padding]);
+
+        var xAxis = d3.svg.axis()
+            .scale(xScale)
+            .orient("bottom");
+
+        var yAxis = d3.svg.axis()
+            .scale(yScale)
+            .orient("left");
+
+        var svg = d3.select("body")
+            .append("svg")
+            .attr("width", w)
+            .attr("height", h);
+
+        svg.append("text")
+            .attr("x", w / 2)
+            .attr("y", 30)
+            .attr("text-anchor", "middle")
+            .style("font-size", "24px")
+            .style("font-weight", "bold")
+            .text("ETHAN GARAIZAR");
+
+        var symbol = d3.svg.symbol();
+
+        svg.selectAll("path.point")
+            .data(dataset)
+            .enter()
+            .append("path")
+            .attr("class", "point")
+            .attr("d", function(d) {
+                return symbol
+                    .type(d.shape)
+                    .size(d.sizeValue * 10)();
+            })
+            .attr("transform", function(d) {
+                return "translate(" + xScale(d.x) + "," + yScale(d.y) + ")";
+            })
+            .attr("fill", "none")
+            .attr("stroke", function(d) {
+                return d.sizeValue > avgSize ? "blue" : "green";
+            })
+            .attr("stroke-width", 1.5);
+
+        svg.append("g")
+            .attr("class", "axis")
+            .attr("transform", "translate(0," + (h - padding) + ")")
+            .call(xAxis);
+
+        svg.append("g")
+            .attr("class", "axis")
+            .attr("transform", "translate(" + padding + ",0)")
+            .call(yAxis);
+    </script>
+</body>
+</html>

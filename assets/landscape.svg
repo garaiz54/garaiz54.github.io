@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2=".13" y2="1"><stop stop-color="#0a1634"/><stop offset=".45" stop-color="#465782"/><stop offset=".77" stop-color="#a68ca7"/><stop offset="1" stop-color="#e4b8ad"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#f4c8c3" stop-opacity=".8"/><stop offset="1" stop-color="#b9a7d6" stop-opacity="0"/></radialGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#9a8da5"/><stop offset=".28" stop-color="#535c83"/><stop offset="1" stop-color="#0a213d"/></linearGradient>
+<linearGradient id="m1" x2=".15" y2="1"><stop stop-color="#8593b4"/><stop offset="1" stop-color="#42516f"/></linearGradient>
+<linearGradient id="m2" x2="0" y2="1"><stop stop-color="#4c658a"/><stop offset="1" stop-color="#273c5a"/></linearGradient>
+<linearGradient id="m3" x2="0" y2="1"><stop stop-color="#334b69"/><stop offset="1" stop-color="#10273e"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="21"/></filter>
+<filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+<pattern id="ripples" width="270" height="44" patternUnits="userSpaceOnUse"><path d="M9 9h78m46 0h35M55 27h134m35 10h37M0 39h31" stroke="#d5d9f0" stroke-opacity=".12" stroke-width="1.4" stroke-linecap="round"/></pattern>
+<g id="pine"><path d="M0 0L-9 18h5l-12 15h8l-14 18h44L8 33h8L4 18h5Z" fill="currentColor"/><path d="M0 47v13" stroke="currentColor" stroke-width="3"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1920v1200H0z"/><ellipse cx="1480" cy="505" rx="760" ry="410" fill="url(#light)"/>
+<circle cx="1475" cy="333" r="44" fill="#e9d9eb" opacity=".65"/>
+<g fill="none" stroke="#e9e0f5" opacity=".17" stroke-linecap="round"><path d="M-50 250Q450 85 1080 235T1970 190" stroke-width="14"/><path d="M900 380Q1400 260 2020 350" stroke-width="7"/></g>
+<path d="M0 610L120 480 190 512 286 406 348 448 427 337 500 426 561 386 672 515 750 465 845 530 960 408 1050 463 1145 370 1252 490 1360 432 1490 550 1640 410 1750 482 1840 379 1920 420V755H0Z" fill="url(#m1)"/>
+<path d="M0 647L135 512 211 543 320 445 402 498 505 455 590 533 705 489 810 589 910 531 1005 601 1113 498 1200 547 1290 485 1410 578 1530 522 1640 599 1765 482 1920 558V780H0Z" fill="url(#m2)"/>
+<path d="M0 595L100 568 210 624 360 560 473 646 560 600 690 660 810 629 952 703 1080 661 1190 705 1350 625 1440 671 1600 580 1705 640 1820 540 1920 585V800H0Z" fill="url(#m3)"/>
+<path d="M0 720h1920v480H0z" fill="url(#water)"/><path d="M0 720h1920v480H0z" fill="url(#ripples)"/>
+<path d="M0 720L100 749 210 725 360 764 473 725 560 749 690 725 810 744 952 721 1080 731 1190 720 1350 756 1440 733 1600 775 1705 744 1820 789 1920 761V720Z" fill="#263e5a" opacity=".65"/>
+<ellipse cx="1410" cy="735" rx="790" ry="31" fill="#d2b7d0" opacity=".4" filter="url(#blur)"/>
+<path d="M0 751Q110 723 213 783T375 828Q230 850 0 903Z" fill="#122b43"/><path d="M1920 714Q1740 728 1640 768T1480 826Q1660 838 1920 913Z" fill="#10273e"/>
+<g color="#10273e"><use href="#pine" transform="translate(28 650) scale(1.6)"/><use href="#pine" transform="translate(69 670) scale(1.2)"/><use href="#pine" transform="translate(105 696) scale(.9)"/><use href="#pine" transform="translate(140 690) scale(1.2)"/><use href="#pine" transform="translate(181 715) scale(.85)"/><use href="#pine" transform="translate(229 748) scale(.7)"/><use href="#pine" transform="translate(1870 632) scale(1.6)"/><use href="#pine" transform="translate(1815 673) scale(1.15)"/><use href="#pine" transform="translate(1772 685) scale(1.1)"/><use href="#pine" transform="translate(1720 712) scale(.85)"/><use href="#pine" transform="translate(1670 730) scale(.65)"/><use href="#pine" transform="translate(1910 610) scale(1.9)"/></g>
+<path d="M0 0h1920v1200H0z" filter="url(#texture)" opacity=".035"/>
+</svg>

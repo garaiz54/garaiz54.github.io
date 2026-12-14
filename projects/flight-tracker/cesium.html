@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 6 | Flight Tracker</title>
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.142/Build/Cesium/Cesium.js"></script>
+  <link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.142/Build/Cesium/Widgets/widgets.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="cesiumContainer"></div>
+  <aside id="panel" aria-label="Flight controls">
+    <header><a href="index.html" style="color:inherit">← Project overview</a><span class="eyebrow">CS 310 / PROJECT 6</span><h1>Flight tracker</h1><p>San Francisco (SFO) → Copenhagen (CPH)</p></header>
+    <div id="status" role="status">Loading Cesium and synthetic flight data…</div><p id="offline-fallback" hidden>3D view unavailable? <a href="replay.html">Open offline route replay</a>.</p>
+    <div class="metrics"><div><small>ALTITUDE (ELLIPSOID)</small><strong id="altitude">—</strong></div><div><small>PROGRESS</small><strong id="progress">—</strong></div></div>
+    <div class="clock" id="timestamp">—</div>
+    <div class="buttons"><button id="play" disabled>Play</button><button id="restart" disabled>Restart</button><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="50" selected>50×</option><option value="250">250×</option><option value="1000">1000×</option></select></div>
+    <div class="buttons"><button id="follow" disabled>Follow aircraft</button><button id="overview" disabled>Full route</button></div>
+    <label class="toggle"><input id="points" type="checkbox" checked> Show sample points</label>
+    <div class="legend"><span class="dot"></span> Samples <span class="line"></span> Flight path</div>
+    <details><summary>Data and credits</summary><p>Original assignment references recorded flight SK936, March 2020, from the <a href="https://cesium.com/learn/cesiumjs-learn/cesiumjs-flight-tracker/" target="_blank" rel="noopener">Cesium tutorial</a> (Flightradar24). This portfolio version uses a synthetic route and a token-free globe. The original recorded data is not redistributed.</p><label>Import your own route JSON or HTML <input id="import" type="file" accept=".json,.html,.txt,.js"></label><p id="warning"></p></details>
+  </aside>
+  
+  <script src="flight-data.js"></script>
+  <script src="cesium.js"></script>
+</body>
+</html>
