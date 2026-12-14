@@ -107,11 +107,11 @@ window.PORTFOLIO = {
   ],
   "achievements": [
     {
-      "title": "CompTIA Security+",
-      "subtitle": "Active · Earned August 18, 2023 (renewed)",
-      "description": "Foundational cybersecurity knowledge covering security operations, threats, architecture and risk.",
-      "image": "",
-      "link": ""
+      "title": "CompTIA Security+ CE",
+      "subtitle": "Active · Earned August 18, 2023 · Valid through August 18, 2029",
+      "description": "Foundational cybersecurity knowledge covering security operations, threats, architecture and risk. Verification instructions appear on the certificate.",
+      "image": "assets/documents/credentials/comptia-security-plus.png",
+      "link": "assets/documents/credentials/comptia-security-plus.pdf"
     },
     {
       "title": "Advanced Cybersecurity Project and Career Readiness Training",
