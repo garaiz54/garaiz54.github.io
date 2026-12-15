@@ -1,4 +1,4 @@
-// Portfolio local adaptation. Winner function retained from submitted server.
+// Portfolio local adaptation. Winner function retained from the original server.
 function checkWinner(board) {
   const lines = [
     [0, 1, 2], [3, 4, 5], [6, 7, 8],

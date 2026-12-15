@@ -1,4 +1,4 @@
-/* Local D3 v3 adaptation of Ethan's submitted v7 force graph, using the original filtered CSVs. */
+/* Local D3 v3 adaptation of my original v7 force graph, using the original filtered CSVs. */
 (()=>{'use strict';const records=window.NETWORK_RECORDS,svg=d3.select('#network'),w=1000,h=700,colors={email:'#3267be',call:'#c24551',meeting:'#298461'};
 const people=new Map(records.employees.map(p=>[p.Name.trim(),p.ID])); const groups=new Set(Object.keys(colors)); const edges=new Map(),names=new Set();
 for(const group of groups)for(const row of records[group]){const [a,b]=[row.Source.trim(),row.Destination.trim()].sort();if(!a||!b||a===b)continue;names.add(a);names.add(b);const key=JSON.stringify([a,b,group]);if(!edges.has(key))edges.set(key,{a,b,group,weight:0});edges.get(key).weight++}

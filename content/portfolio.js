@@ -107,25 +107,11 @@ window.PORTFOLIO = {
   ],
   "achievements": [
     {
-      "title": "CompTIA Security+ CE",
-      "subtitle": "Active · Earned August 18, 2023 · Valid through August 18, 2029",
-      "description": "Foundational cybersecurity knowledge covering security operations, threats, architecture and risk. Verification instructions appear on the certificate.",
-      "image": "assets/documents/credentials/comptia-security-plus.png",
-      "link": "assets/documents/credentials/comptia-security-plus.pdf"
-    },
-    {
-      "title": "Advanced Cybersecurity Project and Career Readiness Training",
-      "subtitle": "Certificate of Completion · September 2026",
-      "description": "Advanced project-based cybersecurity training (June–September 2026), including hands-on practice, real-world case studies and collaborative professional skills development. NIST RAMPS-funded training organized by Stevens Institute of Technology, Rowan University and the American Bureau of Shipping (ABS).",
-      "image": "assets/documents/credentials/nist-ramps-advanced.png",
-      "link": "assets/documents/credentials/nist-ramps-advanced.pdf"
-    },
-    {
-      "title": "Cybersecurity Fundamental and Career Readiness Training",
-      "subtitle": "Certificate of Completion · July 2026",
-      "description": "Introductory cybersecurity training (March–May 2026), including cybersecurity fundamentals, critical infrastructure applications, industry case studies and career readiness development. NIST RAMPS-funded training organized by Stevens Institute of Technology, Rowan University and the American Bureau of Shipping (ABS).",
-      "image": "assets/documents/credentials/nist-ramps-fundamentals.png",
-      "link": "assets/documents/credentials/nist-ramps-fundamentals.pdf"
+      "title": "CompTIA Security+",
+      "subtitle": "Active · Earned August 18, 2023 (renewed)",
+      "description": "Foundational cybersecurity knowledge covering security operations, threats, architecture and risk.",
+      "image": "",
+      "link": ""
     },
     {
       "title": "CyberPatriot Cybersecurity Competition",
@@ -206,7 +192,7 @@ window.PORTFOLIO = {
       "category": "Data & Research",
       "icon": "chart",
       "summary": "Team visual analytics project: my company-activity analysis and interactive employee communication graph.",
-      "description": "Completed April 13, 2026. The original project aggregates fictional VAST challenge contact records into weighted links, measures connectedness, and provides interactive filtering. The demo uses the submitted filtered contact records and original 20 fictional names and IDs; no full raw dataset is bundled.",
+      "description": "Completed April 13, 2026. The original project aggregates fictional VAST challenge contact records into weighted links, measures connectedness, and provides interactive filtering. The demo uses the original filtered contact records and original 20 fictional names and IDs; no full raw dataset is bundled.",
       "technologies": [
         "D3.js v7 (original), v3 (demo)",
         "JavaScript",
@@ -351,7 +337,7 @@ window.PORTFOLIO = {
         "Implemented hexadecimal, Base64 and Base64URL encoding and decoding with input validation.",
         "Implemented a central Ed25519 module using @noble/curves.",
         "Authored tests for round trips, padding, malformed inputs, signing compatibility, altered messages and an RFC 8032 vector.",
-        "Reported passing all ten local Vitest cases (seven encoding and three Ed25519); full repository test output was not supplied.",
+        "Reported passing all ten local Vitest cases (seven encoding and three Ed25519); full repository test output is not included here.",
         "Reported that my encoding and key-generation interface was approved and reused in subsequent team implementation. Learned TypeScript and Vitest during the project."
       ],
       "links": [
@@ -375,11 +361,11 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/documents/research/txcyos/slides/03.png",
-          "alt": "Encoding representations from the submitted presentation"
+          "alt": "Encoding representations from my presentation"
         },
         {
           "src": "assets/documents/research/txcyos/slides/05.png",
-          "alt": "Author-reported test results"
+          "alt": "Vitest results from my presentation"
         }
       ],
       "featured": false,
@@ -403,9 +389,9 @@ window.PORTFOLIO = {
         ],
         "objective": "Provide reliable byte-to-text conversions for the wallet popup and vault, and centralize Ed25519 key generation behind a stable interface.",
         "implementation": "Implement six lossless hex, Base64 and Base64URL conversion functions, validate input and padding, and use @noble/curves for Ed25519 key generation with explicit length checks. Write Vitest tests covering conversion, key generation and interoperability.",
-        "outcome": "Five TypeScript files and a README were submitted. All ten Vitest cases passed locally according to my presentation; I reported that my contribution was approved and reused in the subsequent implementation.",
+        "outcome": "I submitted five TypeScript files and a README. All ten Vitest cases passed locally according to my presentation; I reported that my contribution was approved and reused in the subsequent implementation.",
         "learning": "This was my first experience with TypeScript and Vitest. I also gained experience integrating a cryptographic library, working collaboratively, and troubleshooting Node.js and npm in PowerShell.",
-        "scope": "My contribution covered Tasks 2.1 and 2.2, not the complete wallet. The browser lab uses the submitted encoding helpers and Web Crypto Ed25519; Vitest results are author-reported."
+        "scope": "My contribution covered Tasks 2.1 and 2.2, not the complete wallet. The browser lab uses my original encoding helpers and Web Crypto Ed25519; The Vitest results are reported in my presentation."
       }
     },
     {
@@ -436,7 +422,7 @@ window.PORTFOLIO = {
           "url": "projects/malware-archive/index.html"
         },
         {
-          "label": "View submitted SQL queries",
+          "label": "View original SQL queries",
           "url": "assets/documents/malware-archive-queries.sql"
         }
       ],
@@ -467,7 +453,7 @@ window.PORTFOLIO = {
         ],
         "objective": "Organize malware-related research metadata into a relational database that can support structured information retrieval.",
         "implementation": "Model five entities and three relationship tables, apply primary and foreign keys, and document SQL joins, aggregates, CTEs, subqueries and ordering in MySQL Workbench.",
-        "outcome": "Five-sprint documentation, a conceptual schema and submitted SQL statements. The portfolio explorer displays five precomputed example queries against fictional metadata.",
+        "outcome": "Five-sprint documentation, a conceptual schema and original SQL statements. The portfolio explorer displays five precomputed example queries against fictional metadata.",
         "learning": "I developed experience connecting entity-relationship modeling to practical SQL queries, handling many-to-many relationships and organizing technical information.",
         "scope": "The public explorer uses precomputed SQLite examples, not a live MySQL database. Original full database export is not available."
       }
@@ -596,7 +582,7 @@ window.PORTFOLIO = {
         ],
         "objective": "Extend a 3D globe with time-dynamic aircraft positions and controls for examining a flight route.",
         "implementation": "Use time-sampled positions, velocity-based orientation, a GLB aircraft and route polyline. Provide playback controls, camera modes, route validation and file import.",
-        "outcome": "An interactive CesiumJS globe with animated aircraft, route markers, playback controls and camera tracking. The portfolio edition uses a synthetic route and the supplied aircraft model. An offline route replay is available as a fallback.",
+        "outcome": "An interactive CesiumJS globe with animated aircraft, route markers, playback controls and camera tracking. The portfolio edition uses a synthetic route and the aircraft model used in the coursework. An offline route replay is available as a fallback.",
         "learning": "I gained experience working with time-series position data, coordinate systems, animation, 3D assets and user-controlled visualization.",
         "scope": "Synthetic route replay, not real-time aircraft tracking. Cesium 3D requires internet access and WebGL; live external behavior remains unverified."
       }
@@ -606,7 +592,7 @@ window.PORTFOLIO = {
       "title": "Interactive Aircraft Model",
       "category": "Software & Web",
       "icon": "cube",
-      "summary": "Rotate, tilt and inspect the aircraft model supplied with my flight-tracking coursework.",
+      "summary": "Rotate, tilt and inspect the aircraft model used in my flight-tracking coursework.",
       "description": "This interactive viewer is a portfolio adaptation of the airplane.glb asset included in my Cesium flight tracker. It allows visitors to inspect the aircraft from different angles, zoom and switch to a wireframe display. It is not the original standalone GLB viewer assignment.",
       "technologies": [
         "GLB / glTF",
@@ -615,11 +601,11 @@ window.PORTFOLIO = {
       ],
       "contributions": [
         "The aircraft asset was used in my Cesium flight-tracking coursework.",
-        "The portfolio demonstration provides interactive inspection of the supplied model."
+        "The portfolio demonstration provides interactive inspection of the aircraft model."
       ],
       "links": [
         {
-          "label": "Explore supplied aircraft model (portfolio adaptation)",
+          "label": "Explore aircraft model (portfolio adaptation)",
           "url": "projects/flight-tracker/model.html"
         },
         {
@@ -640,7 +626,7 @@ window.PORTFOLIO = {
           ],
           [
             "Asset",
-            "Supplied airplane.glb"
+            "Coursework asset: airplane.glb"
           ],
           [
             "Showcase",
@@ -648,7 +634,7 @@ window.PORTFOLIO = {
           ]
         ],
         "objective": "Make the aircraft asset used in the flight-tracking coursework independently inspectable in the browser.",
-        "implementation": "The portfolio viewer extracts geometry and material colors from the supplied GLB model and provides rotation, tilt, zoom and wireframe controls.",
+        "implementation": "The portfolio viewer extracts geometry and material colors from the coursework GLB model and provides rotation, tilt, zoom and wireframe controls.",
         "outcome": "An interactive local viewer of the coursework aircraft asset, linked to the related flight tracker.",
         "learning": "The demonstration illustrates how 3D geometry, camera orientation and display modes relate to the aircraft visualization used in the coursework.",
         "scope": "The standalone viewer was created as a portfolio adaptation; it is not the original standalone GLB assignment or a claim of original model authorship.",
@@ -661,7 +647,7 @@ window.PORTFOLIO = {
       "category": "Software & Web",
       "icon": "game",
       "summary": "A retro-styled real-time multiplayer game with player and spectator roles.",
-      "description": "Submitted browser client and Node.js server use Express and WebSockets for shared game state. The client draws a Canvas board, receives role and state updates and displays spectators. A separate local two-player adaptation preserves the retro interface for GitHub Pages; actual multiplayer needs a server.",
+      "description": "The original browser client and Node.js server use Express and WebSockets for shared game state. The client draws a Canvas board, receives role and state updates and displays spectators. A separate local two-player adaptation preserves the retro interface for GitHub Pages; actual multiplayer needs a server.",
       "technologies": [
         "JavaScript",
         "Node.js",
@@ -707,7 +693,7 @@ window.PORTFOLIO = {
         ],
         "objective": "Create a retro-styled multiplayer Tic-Tac-Toe game that synchronizes player and spectator state.",
         "implementation": "Use a Canvas client and Express/WebSocket server with JSON messages, X/O roles, spectator updates, server-side turn validation, and win/draw handling.",
-        "outcome": "Submitted client/server coursework and a playable local two-player adaptation that preserves the original retro visual direction.",
+        "outcome": "Original client/server coursework and a playable local two-player adaptation that preserves the original retro visual direction.",
         "learning": "This project exercised event-driven programming, state synchronization, role handling and validation across client and server boundaries.",
         "scope": "The portfolio demonstration supports local two-player play; the original networked version requires a separately hosted Node.js server."
       }
